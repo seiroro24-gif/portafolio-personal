@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sergio Rodríguez Romero, portafolio de programación</title>
+  <meta name="description" content="Portafolio de Sergio Rodríguez Romero, estudiante de programación: un viaje que empieza cayendo por un hoyo, cruza la ciudad de noche y termina en su escritorio.">
+  <meta name="author" content="Sergio Rodríguez Romero">
+  <meta name="keywords" content="portafolio, programación, Java, Python, HTML, CSS, estudiante, Sergio Rodríguez Romero">
+  <meta name="theme-color" content="#07070d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&amp;family=Rajdhani:wght@500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Lente del menú de cristal: desvía lo que hay detrás en los bordes y separa un poco los colores -->
+  <svg class="lente" aria-hidden="true" width="0" height="0">
+    <filter id="cristal" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feImage href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22600%22%20height%3D%2254%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22r%22%3E%3Cstop%20stop-color%3D%22%23f00%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23000%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22b%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%2300f%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23000%22/%3E%3C/linearGradient%3E%3Cfilter%20id%3D%22s%22%3E%3CfeGaussianBlur%20stdDeviation%3D%226%22/%3E%3C/filter%3E%3C/defs%3E%3Crect%20width%3D%22600%22%20height%3D%2254%22%20fill%3D%22%23000%22/%3E%3Crect%20width%3D%22600%22%20height%3D%2254%22%20rx%3D%2227%22%20fill%3D%22url%28%23r%29%22/%3E%3Crect%20width%3D%22600%22%20height%3D%2254%22%20rx%3D%2227%22%20fill%3D%22url%28%23b%29%22%20style%3D%22mix-blend-mode%3Ascreen%22/%3E%3Crect%20x%3D%229%22%20y%3D%229%22%20width%3D%22582%22%20height%3D%2236%22%20rx%3D%2218%22%20fill%3D%22%23800080%22%20filter%3D%22url%28%23s%29%22/%3E%3C/svg%3E" x="0" y="0" width="100%" height="100%" preserveAspectRatio="none" result="mapa"/>
+      <feDisplacementMap in="SourceGraphic" in2="mapa" scale="-44" xChannelSelector="R" yChannelSelector="B" result="d1"/>
+      <feColorMatrix in="d1" values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0" result="rojo"/>
+      <feDisplacementMap in="SourceGraphic" in2="mapa" scale="-40" xChannelSelector="R" yChannelSelector="B" result="d2"/>
+      <feColorMatrix in="d2" values="0 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 1 0" result="verde"/>
+      <feDisplacementMap in="SourceGraphic" in2="mapa" scale="-36" xChannelSelector="R" yChannelSelector="B" result="d3"/>
+      <feColorMatrix in="d3" values="0 0 0 0 0  0 0 0 0 0  0 0 1 0 0  0 0 0 1 0" result="azul"/>
+      <feBlend in="rojo" in2="verde" mode="screen" result="rv"/>
+      <feBlend in="rv" in2="azul" mode="screen" result="luz"/>
+      <feGaussianBlur in="luz" stdDeviation="1.1"/>
+    </filter>
+  </svg>
+
+  <a class="saltar" href="#portafolio">Saltar el viaje e ir a los proyectos</a>
+
+  <!-- ===== CABECERA Y MENÚ ===== -->
+  <header class="cabecera">
+    <a class="cabecera__nombre" href="#inicio">Sergio</a>
+    <nav aria-label="Paradas del viaje">
+      <ul>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#camino">Mi camino</a></li>
+        <li><a href="#portafolio">Portafolio</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== PARADA 1: EL NOMBRE ENCIMA DEL HOYO ===== -->
+    <section class="inicio" id="inicio" aria-labelledby="nombre-completo">
+      <h1 class="nombre" id="nombre-completo"><span data-corte="Sergio">Sergio</span> <span data-corte="Rodríguez">Rodríguez</span> <span data-corte="Romero">Romero</span></h1>
+      <p class="pista">Baja para entrar</p>
+    </section>
+
+    <!-- ===== PARADA 2: DENTRO DEL HOYO =====
+         EDITAR: cambia lo que hay entre corchetes [ ] por tus textos.
+         Intenta no pasar de unas 20 palabras en cada uno. -->
+    <section class="sobre-mi" id="sobre-mi" aria-labelledby="titulo-sobre-mi">
+      <h2 class="dato dato-0" id="titulo-sobre-mi">Sobre mí</h2>
+
+      <article class="dato dato-1">
+        <h3>Quién soy</h3>
+        <p>[Escribe aquí tu presentación en una o dos frases]</p>
+      </article>
+
+      <article class="dato dato-2">
+        <h3>Qué estudio</h3>
+        <p>[Escribe aquí tu curso y tu centro]</p>
+      </article>
+
+      <article class="dato dato-3">
+        <h3>Qué me gusta</h3>
+        <p>[Escribe aquí dos o tres aficiones]</p>
+      </article>
+    </section>
+
+    <!-- ===== PARADA 3: LA CALLE Y LA CARRETERA =====
+         EDITAR: estos textos salen en el cielo mientras avanzas por la carretera.
+         Aquí cabe más: hasta unas 50 palabras en cada uno. -->
+    <section class="camino" id="camino" aria-labelledby="titulo-camino">
+      <h2 class="camino__titulo" id="titulo-camino">Mi camino</h2>
+
+      <article class="cielo cielo-1">
+        <h3>Mi recorrido</h3>
+        <p>[Escribe aquí qué has hecho hasta ahora: cómo empezaste, qué has estudiado y qué has construido. Este hueco admite tres o cuatro líneas de texto.]</p>
+      </article>
+
+      <article class="cielo cielo-2">
+        <h3>Mis objetivos</h3>
+        <p>[Escribe aquí adónde quieres llegar: lo que quieres aprender este curso y en qué te gustaría trabajar. Este hueco admite tres o cuatro líneas de texto.]</p>
+      </article>
+
+      <article class="cielo cielo-3">
+        <h3>Mis habilidades</h3>
+        <p>[Escribe aquí lo que sabes hacer: lenguajes, herramientas y formas de trabajar. Este hueco admite tres o cuatro líneas de texto.]</p>
+      </article>
+    </section>
+
+    <!-- ===== PARADAS 4 Y 5: LA CASA, EL GARAJE Y LA HABITACIÓN (solo dibujo, ver abajo) ===== -->
+    <div class="llegada"></div>
+
+    <!-- ===== PARADA 6: LA PANTALLA DEL MONITOR ===== -->
+    <div class="pantalla">
+
+      <section class="portafolio" id="portafolio" aria-labelledby="titulo-portafolio">
+        <h2 id="titulo-portafolio">Portafolio</h2>
+        <p class="entradilla">Cuatro programas míos, tal como se ven en la terminal. El código de cada uno está en GitHub.</p>
+
+        <div class="galeria">
+          <article class="proyecto serpiente">
+            <pre class="salida" role="img" aria-label="Tablero del juego: la serpiente de almohadillas va hacia la comida, un símbolo de dólar">----------------------------------------
+|                                      |
+|                                      |
+|                                      |
+|                                      |
+|                                      |
+|                                      |
+|                   <b>#######&gt;</b>     <em>$</em>     |
+|                   <b>#</b>                  |
+|                   <b>#</b>                  |
+|                   <b>#</b>                  |
+|           <b>#########</b>                  |
+|           <b>#</b>                          |
+|           <b>#</b>                          |
+|           <b>#</b>                          |
+|      <b>######</b>                          |
+|                                      |
+|                                      |
+|                                      |
+----------------------------------------</pre>
+            <div class="proyecto__texto">
+              <h3><a href="https://github.com/seiroro24-gif/Snake-Game-Java">Snake</a></h3>
+              <p>La serpiente de siempre, dentro de la terminal. Se mueve con WASD o con las flechas, crece con cada $ y no te deja girar en redondo.</p>
+              <p class="proyecto__hecho">Java 17 y Lanterna</p>
+            </div>
+          </article>
+          <article class="proyecto sudoku">
+            <pre class="salida" role="img" aria-label="Sudoku a medio resolver dibujado en la terminal, con tres corazones de vida">    a b c   d e f   g h i     vidas:
+                              <em>❤︎❤︎❤︎</em>
+a   <b>4</b> · <b>9</b> | · <b>7</b> · | · <b>2</b> ·
+b   <b>2</b> <b>8</b> <b>7</b> | · <b>9</b> · | · <b>3</b> ·
+c   <b>6</b> · · | · <b>2</b> · | · <b>9</b> <b>4</b>
+    ------| ------| ------
+d   <b>5</b> <b>7</b> <b>3</b> | · <b>1</b> <b>8</b> | · · ·
+e   <b>8</b> · · | · · · | <b>4</b> <b>1</b> ·
+f   <b>9</b> · <b>1</b> | <b>2</b> <b>5</b> <b>6</b> | <b>8</b> · ·
+    ------| ------| ------
+g   · · · | <b>7</b> <b>4</b> · | <b>3</b> · ·
+h   · <b>5</b> · | · · <b>9</b> | · <b>8</b> ·
+i   <b>3</b> · · | <b>5</b> <b>8</b> <b>1</b> | <b>9</b> · ·</pre>
+            <div class="proyecto__texto">
+              <h3><a href="https://github.com/seiroro24-gif/Sudoku-Java">Sudoku</a></h3>
+              <p>Eliges dificultad, escribes la casilla y el número, y tienes tres vidas para acabarlo.</p>
+              <p class="proyecto__hecho">Java, tres niveles</p>
+            </div>
+          </article>
+          <article class="proyecto geometria">
+            <pre class="salida" role="img" aria-label="Una estrella dibujada con signos de interrogación">             ? ?
+            ?? ??
+           ??? ???
+       ??????? ????????
+?????????????? ??????????????
+  ???????????? ????????????
+    ?????????? ??????????
+      ???????? ????????
+      ???????? ????????
+      ???????? ????????
+      ???????? ????????
+     ????????   ????????
+     ????           ????</pre>
+            <div class="proyecto__texto">
+              <h3><a href="https://github.com/seiroro24-gif/Geometria-ASCII-Java">Geometría ASCII</a></h3>
+              <p>Estrellas, corazones, círculos y cónicas dibujados con interrogaciones al tamaño que pidas.</p>
+              <p class="proyecto__hecho">Java y trigonometría</p>
+            </div>
+          </article>
+          <article class="proyecto katas">
+            <pre class="salida" role="img" aria-label="Menú del programa: pide el número de ejercicio y muestra su resultado">Escriba el número del ejercicio
+que desea ejecutar (1-40) y
+escriba fin para salir: <b>7</b>
+['(1, 2)', '(3, 4)', '(4, 5)', '(6, 7)']
+Escriba el número del ejercicio
+que desea ejecutar (1-40) y
+escriba fin para salir: <b>20</b>
+[1, 2, 3, 5, 6, 9]
+Escriba el número del ejercicio
+que desea ejecutar (1-40) y
+escriba fin para salir: <b>fin</b></pre>
+            <div class="proyecto__texto">
+              <h3><a href="https://github.com/seiroro24-gif/Katas-Python">Katas de Python</a></h3>
+              <p>Cuarenta ejercicios resueltos y comentados: funciones, listas, excepciones y clases.</p>
+              <p class="proyecto__hecho">Python</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="contacto" id="contacto" aria-labelledby="titulo-contacto">
+        <div class="contacto__texto">
+          <h2 id="titulo-contacto">Contacto</h2>
+          <p class="entradilla">[Escribe aquí una frase para animar a que te escriban]</p>
+        </div>
+        <!-- EDITAR: una página sin servidor no puede enviar correos.
+             Pon en action la dirección de tu servicio de formularios. -->
+        <form class="formulario" action="#contacto" method="get">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" name="nombre" type="text" autocomplete="name" required>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+          <button type="submit">Enviar mensaje</button>
+        </form>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ===== PIE DE PÁGINA (también dentro del monitor) ===== -->
+  <footer class="pie">
+    <p>&copy; 2026 Sergio Rodríguez Romero</p>
+    <ul>
+      <li><a href="https://github.com/seiroro24-gif">Mi perfil de GitHub</a></li>
+      <li><a href="#inicio">Volver arriba</a></li>
+    </ul>
+  </footer>
+
+  <!-- =====================================================================
+       ESCENARIO: los fotogramas del viaje, renderizados en 3D con Blender.
+       Es solo decoración (aria-hidden): cada <i> es una imagen que está
+       guardada al final de styles.css. No hace falta tocarlo.
+       ===================================================================== -->
+  <div class="escenario" aria-hidden="true">
+    <div class="pelicula">
+      <i class="f0"></i><i class="f1"></i><i class="f2"></i><i class="f3"></i><i class="f4"></i><i class="f5"></i><i class="f6"></i><i class="f7"></i>
+      <i class="f8"></i><i class="f9"></i><i class="f10"></i><i class="f11"></i><i class="f12"></i><i class="f13"></i><i class="f14"></i><i class="f15"></i>
+      <i class="f16"></i><i class="f17"></i><i class="f18"></i><i class="f19"></i><i class="f20"></i><i class="f21"></i><i class="f22"></i><i class="f23"></i>
+      <i class="f24"></i><i class="f25"></i><i class="f26"></i><i class="f27"></i><i class="f28"></i><i class="f29"></i><i class="f30"></i><i class="f31"></i>
+      <i class="f32"></i><i class="f33"></i><i class="f34"></i><i class="f35"></i><i class="f36"></i><i class="f37"></i><i class="f38"></i><i class="f39"></i>
+      <i class="f40"></i><i class="f41"></i><i class="f42"></i><i class="f43"></i><i class="f44"></i><i class="f45"></i><i class="f46"></i><i class="f47"></i>
+      <i class="f48"></i><i class="f49"></i><i class="f50"></i><i class="f51"></i><i class="f52"></i><i class="f53"></i><i class="f54"></i><i class="f55"></i>
+      <i class="f56"></i><i class="f57"></i><i class="f58"></i><i class="f59"></i><i class="f60"></i><i class="f61"></i><i class="f62"></i><i class="f63"></i>
+      <i class="f64"></i><i class="f65"></i><i class="f66"></i><i class="f67"></i><i class="f68"></i><i class="f69"></i><i class="f70"></i><i class="f71"></i>
+      <i class="f72"></i><i class="f73"></i><i class="f74"></i><i class="f75"></i><i class="f76"></i><i class="f77"></i><i class="f78"></i><i class="f79"></i>
+      <i class="f80"></i><i class="f81"></i><i class="f82"></i><i class="f83"></i><i class="f84"></i><i class="f85"></i><i class="f86"></i><i class="f87"></i>
+      <i class="f88"></i><i class="f89"></i><i class="f90"></i><i class="f91"></i><i class="f92"></i><i class="f93"></i><i class="f94"></i><i class="f95"></i>
+      <i class="f96"></i><i class="f97"></i><i class="f98"></i><i class="f99"></i><i class="f100"></i><i class="f101"></i><i class="f102"></i><i class="f103"></i>
+      <i class="f104"></i><i class="f105"></i><i class="f106"></i><i class="f107"></i><i class="f108"></i><i class="f109"></i><i class="f110"></i><i class="f111"></i>
+      <i class="f112"></i><i class="f113"></i><i class="f114"></i><i class="f115"></i><i class="f116"></i><i class="f117"></i><i class="f118"></i><i class="f119"></i>
+      <i class="f120"></i><i class="f121"></i><i class="f122"></i><i class="f123"></i><i class="f124"></i><i class="f125"></i><i class="f126"></i><i class="f127"></i>
+      <i class="f128"></i><i class="f129"></i><i class="f130"></i><i class="f131"></i><i class="f132"></i><i class="f133"></i><i class="f134"></i><i class="f135"></i>
+      <i class="f136"></i><i class="f137"></i><i class="f138"></i><i class="f139"></i><i class="f140"></i><i class="f141"></i><i class="f142"></i><i class="f143"></i>
+      <i class="f144"></i><i class="f145"></i><i class="f146"></i><i class="f147"></i><i class="f148"></i><i class="f149"></i><i class="f150"></i><i class="f151"></i>
+      <i class="f152"></i><i class="f153"></i><i class="f154"></i><i class="f155"></i><i class="f156"></i><i class="f157"></i><i class="f158"></i><i class="f159"></i>
+      <i class="f160"></i><i class="f161"></i><i class="f162"></i><i class="f163"></i><i class="f164"></i><i class="f165"></i><i class="f166"></i><i class="f167"></i>
+      <i class="f168"></i><i class="f169"></i><i class="f170"></i><i class="f171"></i><i class="f172"></i><i class="f173"></i><i class="f174"></i><i class="f175"></i>
+      <i class="f176"></i><i class="f177"></i><i class="f178"></i><i class="f179"></i><i class="f180"></i><i class="f181"></i><i class="f182"></i><i class="f183"></i>
+      <i class="f184"></i><i class="f185"></i><i class="f186"></i><i class="f187"></i><i class="f188"></i><i class="f189"></i><i class="f190"></i><i class="f191"></i>
+      <i class="f192"></i><i class="f193"></i><i class="f194"></i><i class="f195"></i><i class="f196"></i><i class="f197"></i><i class="f198"></i><i class="f199"></i>
+      <i class="f200"></i><i class="f201"></i><i class="f202"></i><i class="f203"></i><i class="f204"></i><i class="f205"></i><i class="f206"></i><i class="f207"></i>
+      <i class="f208"></i><i class="f209"></i>
+    </div>
+    <div class="penumbra"></div>
+    <div class="brillo"></div>
+    <i class="bisel"></i>
+  </div>
+
+</body>
+</html>
